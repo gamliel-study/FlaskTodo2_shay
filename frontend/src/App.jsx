@@ -69,9 +69,9 @@ export default function App() {
 
   return (
     <main className="app">
-      <h1>Todos</h1>
+      <h1>Gamliel's Todos</h1>
 
-      <AddTodo onAdd={handleAdd} />
+      <AddTodo onAdd={handleAdd} /><h1>Gamliel's Todos</h1>
 
       {error && (
         <p className="error" role="alert">
