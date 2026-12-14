@@ -71,7 +71,7 @@ export default function App() {
     <main className="app">
       <h1>Gamliel's Todos</h1>
 
-      <AddTodo onAdd={handleAdd} /><h1>Gamliel's Todos</h1>
+      <AddTodo onAdd={handleAdd} />
 
       {error && (
         <p className="error" role="alert">
@@ -84,6 +84,10 @@ export default function App() {
       ) : (
         <TodoList todos={todos} onToggle={handleToggle} onDelete={handleDelete} />
       )}
+
+      <footer>
+        <p>Created by Gamliel</p>
+      </footer>
     </main>
-  )
-}
+    )
+    }
