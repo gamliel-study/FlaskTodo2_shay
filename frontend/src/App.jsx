@@ -69,7 +69,7 @@ export default function App() {
 
   return (
     <main className="app">
-      <h1>Gamliel's Todos</h1>
+      <h1>Student A Todo List</h1>
 
       <AddTodo onAdd={handleAdd} />
 
